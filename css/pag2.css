@@ -1,0 +1,140 @@
+.contenedor-cuadros {
+    background-color: rgb(164, 100, 237);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    width: 100%;               
+    max-width: 100%;          
+    aspect-ratio: 16 / 10;     
+    border: 3px solid #000000; 
+    box-sizing: border-box;
+}
+.cuadro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    box-sizing: border-box;
+    padding: 5%; 
+}
+.c-derecha { border-right: 2px solid #000000; }
+.c-abajo { border-bottom: 2px solid #000000; }
+
+.caja-borde-negro {
+    border: 2px solid #000000;
+    display: flex;
+    background: transparent;
+}
+/* FIGURA 1: Bandera Horizontal */
+.flag-h {
+    flex-direction: column;
+    width: 50%;
+    height: 60%;
+}
+.linea-h {
+    background-color: red;
+    flex: 1;
+    width: 100%;
+}
+.linea-h:not(:last-child) {
+    border-bottom: 2px solid #000000; 
+}
+.linea-j {
+    background-color: yellow;
+    flex: 1;
+    width: 100%;
+}
+.linea-j:not(:last-child) {
+    border-bottom: 2px solid #000000; 
+}
+.linea-k {
+    background-color: green;
+    flex: 1;
+    width: 100%;
+}
+.linea-k:not(:last-child) {
+    border-bottom: 2px solid #000000; 
+}
+/* FIGURA 2: Rectángulos Concántricos */
+.rec-grande {
+    background-color: brown;
+    width: 65%;
+    height: 60%;
+    border: 2px solid #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rec-mediano {
+    background-color: chocolate;
+    width: 70%;
+    height: 65%;
+    border: 2px solid #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rec-chico {
+    background-color: crimson;
+    width: 60%;
+    height: 50%;
+    border: 2px solid #000000;
+}
+/* FIGURA 3: Bandera Vertical */
+.flag-v {
+    flex-direction: row;
+    width: 50%;
+    height: 60%;
+}
+.linea-v {
+    background-color: red;
+    flex: 1;
+    height: 100%;
+}
+.linea-v:not(:last-child) {
+    border-right: 2px solid #000000; 
+}
+.linea-w {
+    background-color: yellow;
+    flex: 1;
+    height: 100%;
+}
+.linea-w:not(:last-child) {
+    border-right: 2px solid #000000; 
+}
+.linea-x {
+    background-color: green;
+    flex: 1;
+    height: 100%;
+}
+.linea-x:not(:last-child) {
+    border-right: 2px solid #000000; 
+}
+/* FIGURA 4: Ruedas / Círculos Concéntricos */
+.circulo-grande {
+    background-color: aliceblue;
+    width: 55%;
+    aspect-ratio: 1 / 1; 
+    border: 2px solid #000000;
+    border-radius: 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circulo-mediano {
+    background-color: aqua;
+    width: 65%;
+    height: 65%;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circulo-chico {
+    background-color: #000000;
+    width: 50%;
+    height: 50%;
+    border: 2px solid #000000;
+    border-radius: 50%;
+}

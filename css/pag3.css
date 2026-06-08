@@ -1,0 +1,81 @@
+
+.contenedor-conversor {
+    border: 3px solid #000000;   
+    padding: 4vw;                
+    width: 90%;                
+    max-width: 100%;            
+    margin: 20px auto;           
+    box-sizing: border-box;
+    background-color: #80005e;    
+    font-family: Arial, sans-serif;
+    color: aliceblue;
+}
+.contenedor-conversor h2 {
+    color: #ffffff;              
+    margin-top: 0;
+    margin-bottom: 5vw;
+    font-size: clamp(1.1rem, 4vw, 1.4rem); 
+    font-weight: bold;
+}
+.campo-grupo {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 4vw;
+    color: aliceblue;           
+}
+.campo-grupo label {
+    font-weight: bold;
+    font-size: clamp(0.85rem, 3.2vw, 1.05rem); 
+    color: #ffffff;                
+    text-transform: uppercase;     
+    padding-right: 10px;          
+}
+.campo-grupo:nth-child(2) label {
+    color: #ffffff;                
+}
+.campo-grupo input, 
+.campo-grupo select {
+    width: 60%;                  
+    height: 36px;
+    background-color: #db2a7d;   
+    border: 1px solid #d61e64;
+    color: aliceblue;
+    padding: 0 8px;
+    font-size: clamp(0.9rem, 3vw, 1rem);
+    box-sizing: border-box;
+}
+.botones-resultado {
+    display: flex;
+    gap: 3vw;                   
+    margin-top: 5vw;
+    align-items: center;
+    color: aliceblue;
+}
+#btn-calcular {
+    background-color: #791533;   
+    color: #ffffff;              
+    border: 1px solid #000000;
+    padding: 8px 16px;
+    font-size: clamp(0.8rem, 2.8vw, 0.9rem);
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    white-space: nowrap;         
+}
+#resultado-caja {
+    flex: 1;                     
+    background-color: #b31957;   
+    height: 36px;
+    display: flex;
+    align-items: center;         
+    padding-left: 12px;
+    font-weight: bold;
+    font-size: clamp(0.95rem, 3.2vw, 1.1rem);
+    box-sizing: border-box;
+    overflow-x: auto;  
+    color: aliceblue;          
+}
+::placeholder {
+    color: aliceblue;
+}
